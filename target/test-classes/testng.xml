@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Adactin Hotel Booking Suite">
+
+<listeners>
+
+<listener class-name="com.adactin.qa.listeners.MyListeners"></listener>
+</listeners>
+  <test  name="Adactin Testcases">
+    <classes>
+      <class name="com.adactin.qa.testcases.LoginTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
